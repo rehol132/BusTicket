@@ -1,0 +1,41 @@
+﻿<Window x:Class="BusTicketSystem.CashierWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="РАБОЧЕЕ МЕСТО КАССИРА" Height="600" Width="800" Background="White">
+    <DockPanel>
+        <Border DockPanel.Dock="Top" Background="#888888" Height="40">
+            <TextBlock Text="РАБОЧЕЕ МЕСТО КАССИРА" Foreground="White" VerticalAlignment="Center" Margin="10,0"/>
+        </Border>
+
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Поиск -->
+            <Border Grid.Row="0" BorderBrush="Blue" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+                <TextBlock Text="🔍 Найти рейс: {Откуда} {Куда} {Дата} > Кнопка 'Найти'"/>
+            </Border>
+
+            <!-- Кнопки действий -->
+            <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+                <Button Content="🎫 ПРОДАТЬ БИЛЕТ" Background="LightGreen" Width="200" Height="40" Margin="0,0,10,0"/>
+                <Button Content="↩ ВОЗВРАТ БИЛЕТА" Background="LightPink" Width="200" Height="40"/>
+            </StackPanel>
+
+            <!-- Транзакции -->
+            <TextBlock Grid.Row="2" Text="Последние транзакции (Касса):" FontWeight="Bold" Margin="0,0,0,5"/>
+            <DataGrid Grid.Row="2" Margin="0,20,0,0" AutoGenerateColumns="False">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Билет" Width="*"/>
+                    <DataGridTextColumn Header="Пассажир" Width="*"/>
+                    <DataGridTextColumn Header="Место" Width="*"/>
+                    <DataGridTextColumn Header="Цена" Width="*"/>
+                    <DataGridTextColumn Header="Статус" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+    </DockPanel>
+</Window>

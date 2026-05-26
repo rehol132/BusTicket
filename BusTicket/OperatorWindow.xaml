@@ -1,0 +1,35 @@
+﻿<Window x:Class="BusTicketSystem.OperatorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ПАНЕЛЬ ОПЕРАТОРА (Диспетчер)" Height="600" Width="900" Background="White">
+    <DockPanel>
+        <Border DockPanel.Dock="Top" Background="#555555" Height="40">
+            <TextBlock Text="ПАНЕЛЬ ОПЕРАТОРА (Диспетчер)" Foreground="White" VerticalAlignment="Center" Margin="10,0"/>
+        </Border>
+
+        <Border DockPanel.Dock="Left" Width="200" BorderBrush="Gray" BorderThickness="1" Margin="5">
+            <StackPanel Margin="10">
+                <Button Content="📅 Расписание рейсов" Margin="0,0,0,5" HorizontalAlignment="Stretch"/>
+                <Button Content=" Мониторинг продаж" Margin="0,0,0,5" HorizontalAlignment="Stretch"/>
+                <Button Content="💰 Цены и скидки" Margin="0,0,0,5" HorizontalAlignment="Stretch"/>
+            </StackPanel>
+        </Border>
+
+        <Grid Margin="10">
+            <DataGrid AutoGenerateColumns="False" HeadersVisibility="Column">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Width="50"/>
+                    <DataGridTextColumn Header="Маршрут" Width="*"/>
+                    <DataGridTextColumn Header="Дата" Width="80"/>
+                    <DataGridTextColumn Header="Время" Width="60"/>
+                    <DataGridTextColumn Header="Автобус" Width="80"/>
+                    <DataGridTextColumn Header="Загрузка" Width="80"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <StackPanel VerticalAlignment="Bottom" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+                <Button Content="+ Добавить рейс" Margin="5"/>
+                <Button Content="✏ Изменить время/автобус" Margin="5"/>
+            </StackPanel>
+        </Grid>
+    </DockPanel>
+</Window>

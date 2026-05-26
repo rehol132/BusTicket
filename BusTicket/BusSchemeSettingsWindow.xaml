@@ -1,0 +1,26 @@
+﻿<Window x:Class="BusTicketSystem.BusSchemeSettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Настройка схемы автобуса" Height="500" Width="600" Background="White">
+    <Grid Margin="10">
+        <StackPanel>
+            <TextBlock Text="Настройка схемы автобуса" FontWeight="Bold" FontSize="16" Margin="0,0,0,10"/>
+
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                <TextBlock Text="Автобус:" VerticalAlignment="Center"/>
+                <TextBox Text="А123ВС178 (Mercedes-Benz Travego)" Width="300" Margin="5,0,0,0"/>
+            </StackPanel>
+
+            <DataGrid Height="300" AutoGenerateColumns="False">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Ряд" Width="50"/>
+                    <DataGridTextColumn Header="Место" Width="50"/>
+                    <DataGridTextColumn Header="Категория" Width="*"/>
+                    <DataGridTextColumn Header="Множитель" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <Button Content="Сохранить" Width="100" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,24 @@
+﻿<Window x:Class="BusTicketSystem.NotificationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Системное уведомление" Height="200" Width="400" WindowStartupLocation="CenterScreen" Background="White">
+    <Border BorderBrush="Red" BorderThickness="2" Margin="5">
+        <Grid Margin="15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0" Text="⚠ СИСТЕМНОЕ УВЕДОМЛЕНИЕ" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+            <TextBlock Grid.Row="1" TextWrapping="Wrap" TextAlignment="Center" VerticalAlignment="Center">
+                Место 5А (Рейс №1) только что было забронировано<LineBreak/>
+                другим кассиром (Касса №3).<LineBreak/>
+                Выбор места отменен.
+            </TextBlock>
+
+            <Button Grid.Row="2" Content="Понятно" Width="100" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+        </Grid>
+    </Border>
+</Window>
